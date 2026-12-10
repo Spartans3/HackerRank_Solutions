@@ -71,38 +71,57 @@ Here is a list of my solutions on HackkerRank, I hope these helps.
 |63| Implementation | [Lisa's Workbook](https://www.hackerrank.com/challenges/lisa-workbook/problem) | [LisasWorkbook.java](/Problem%20Solving%20(Algorithms)/LisasWorkbook.java) | 25 | Easy
 |64| Bit Manipulation | [Lonely Integer](https://www.hackerrank.com/challenges/lonely-integer/problem) | [LonelyInteger.java](/Problem%20Solving%20(Algorithms)/LonelyInteger.java) | 20 | Easy
 |65| Greedy | [Luck Balance](https://www.hackerrank.com/challenges/luck-balance/problem) | [LuckBalance.java](/Problem%20Solving%20(Algorithms)/LuckBalance.java) | 20 | Easy
-|66| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|67| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|68| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|69| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|70| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|71| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|72| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|73| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|74| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|75| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|76| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|77| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|78| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|79| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|80| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|81| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|82| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|83| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|84| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|85| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|86| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|87| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|88| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|89| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|90| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|91| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|92| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|93| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|94| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|95| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|96| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|97| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|98| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|99| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
-|100| | []() | [](/Problem%20Solving%20(Algorithms)/) | |
+|66| Greedy | [Jim and the Orders](https://www.hackerrank.com/challenges/jim-and-the-orders/problem) | [JimAndTheOrders.java](/Problem%20Solving%20(Algorithms)/JimAndTheOrders.java) | 40 | Easy
+|67| Strings | [Making Anagrams](https://www.hackerrank.com/challenges/making-anagrams/problem) | [MakingAnagrams.java](/Problem%20Solving%20(Algorithms)/MakingAnagrams.java) | 30 | Easy
+|68| Implementation | [Manasa and Stones](https://www.hackerrank.com/challenges/manasa-and-stones/problem) | [ManasaAndStones.java](/Problem%20Solving%20(Algorithms)/ManasaAndStones.java) | 30 | Easy
+|69| Greedy | [Marc's Cakewalk](https://www.hackerrank.com/challenges/marcs-cakewalk/problem) | [MarcsCakewalk.java](/Problem%20Solving%20(Algorithms)/MarcsCakewalk.java) | 15 | Easy
+|70| Greedy | [Mark and Toys](https://www.hackerrank.com/challenges/mark-and-toys/problem) | [MarkAndToys.java](/Problem%20Solving%20(Algorithms)/MarkAndToys.java) | 35 | Easy
+|71| Strings | [Mars Exploration](https://www.hackerrank.com/challenges/mars-exploration/problem) | [MarsExploration.java](/Problem%20Solving%20(Algorithms)/MarsExploration.java) | 15 | Easy
+|72| Greedy | [Max Min](https://www.hackerrank.com/challenges/angry-children/problem) | [MaxMin.java](/Problem%20Solving%20(Algorithms)/MaxMin.java) | 35 | Medium
+|73| Bit Manipulation | [Maximizing XOR](https://www.hackerrank.com/challenges/maximizing-xor/problem) | [MaximizingXOR.java](/Problem%20Solving%20(Algorithms)/MaximizingXOR.java) | 30 | Easy
+|74| Greedy | [Maximum Perimeter Triangle](https://www.hackerrank.com/challenges/maximum-perimeter-triangle/problem) | [MaximumPerimeterTriangle.java](/Problem%20Solving%20(Algorithms)/MaximumPerimeterTriangle.java) | 20 | Easy
+|75| Implementation | [Migratory Birds](https://www.hackerrank.com/challenges/migratory-birds/problem) | [MigratoryBirds.java](/Problem%20Solving%20(Algorithms)/MigratoryBirds.java) | 10 | Easy
+|76| Warmup | [Mini-Max Sum](https://www.hackerrank.com/challenges/mini-max-sum/problem) | [MiniMaxSum.java](/Problem%20Solving%20(Algorithms)/MiniMaxSum.java) | 10 | Easy
+|77| Greedy | [Minimum Absolute Difference in an Array](https://www.hackerrank.com/challenges/minimum-absolute-difference-in-an-array/problem) | [MinimumAbsoluteDifferenceInAnArray.java](/Problem%20Solving%20(Algorithms)/MinimumAbsoluteDifferenceInAnArray.java) | 15 | Easy
+|78| Implementation | [Minimum Distances](https://www.hackerrank.com/challenges/minimum-distances/problem) | [MinimumDistances.java](/Problem%20Solving%20(Algorithms)/MinimumDistances.java) | 20 | Easy
+|79| Search | [Missing Numbers](https://www.hackerrank.com/challenges/missing-numbers/problem) | [MissingNumbers.java](/Problem%20Solving%20(Algorithms)/MissingNumbers.java) | 45 | Easy
+|80| Implementation | [Modified Kaprekar Numbers](https://www.hackerrank.com/challenges/kaprekar-numbers/problem) | [ModifiedKaprekarNumbers.java](/Problem%20Solving%20(Algorithms)/ModifiedKaprekarNumbers.java) | 30 | Easy
+|81| Implementation | [Organizing Containers of Balls](https://www.hackerrank.com/challenges/organizing-containers-of-balls/problem) | [OrganizingContainersOfBalls.java](/Problem%20Solving%20(Algorithms)/OrganizingContainersOfBalls.java) | 30 | Medium
+|82| Search | [Pairs](https://www.hackerrank.com/challenges/pairs/problem) | [Pairs.java](/Problem%20Solving%20(Algorithms)/Pairs.java) | 50 | Medium
+|83| Strings | [Palindrome Index](https://www.hackerrank.com/challenges/palindrome-index/problem) | [PalindromeIndex.java](/Problem%20Solving%20(Algorithms)/PalindromeIndex.java) | 25 | Easy
+|84| Strings | [Pangrams](https://www.hackerrank.com/challenges/pangrams/problem) | [Pangrams.java](/Problem%20Solving%20(Algorithms)/Pangrams.java) | 20 | Easy
+|85| Greedy | [Permuting Two Arrays](https://www.hackerrank.com/challenges/two-arrays/problem) | [PermutingTwoArrays.java](/Problem%20Solving%20(Algorithms)/PermutingTwoArrays.java) | 40 | Easy
+|86| Implementation | [Picking Numbers](https://www.hackerrank.com/challenges/picking-numbers/problem) | [PickingNumbers.java](/Problem%20Solving%20(Algorithms)/PickingNumbers.java) | 20 | Easy
+|87| Warmup | [Plus Minus](https://www.hackerrank.com/challenges/plus-minus/problem) | [PlusMinus.java](/Problem%20Solving%20(Algorithms)/PlusMinus.java) | 10 | Easy
+|88| Greedy | [Priyanka and Toys](https://www.hackerrank.com/challenges/priyanka-and-toys/problem) | [PriyankaAndToys.java](/Problem%20Solving%20(Algorithms)/PriyankaAndToys.java) | 30 | Easy
+|89| Sorting | [Quicksort 1 - Partition](https://www.hackerrank.com/challenges/quicksort1/problem) | [Quicksort1Partition.java](/Problem%20Solving%20(Algorithms)/Quicksort1Partition.java) | 10 | Easy
+|90| Search | [Red Knight's Shortest Path](https://www.hackerrank.com/challenges/red-knights-shortest-path/problem) | [RedKnightsShortestPath.java](/Problem%20Solving%20(Algorithms)/RedKnightsShortestPath.java) | 60 | Medium
+|91| Implementation | [Repeated String](https://www.hackerrank.com/challenges/repeated-string/problem) | [RepeatedString.java](/Problem%20Solving%20(Algorithms)/RepeatedString.java) | 20 | Easy
+|92| Sorting | [Running Time of Algorithms](https://www.hackerrank.com/challenges/runningtime/problem) | [RunningTimeOfAlgorithms.java](/Problem%20Solving%20(Algorithms)/RunningTimeOfAlgorithms.java) | 30 | Easy
+|93| Implementation | [Save the Prisoner!](https://www.hackerrank.com/challenges/save-the-prisoner/problem) | [SaveThePrisoner.java](/Problem%20Solving%20(Algorithms)/SaveThePrisoner.java) | 15 | Easy
+|94| Implementation | [Sequence Equation](https://www.hackerrank.com/challenges/permutation-equation/problem) | [SequenceEquation.java](/Problem%20Solving%20(Algorithms)/SequenceEquation.java) | 20 | Easy
+|95| Implementation | [Service Lane](https://www.hackerrank.com/challenges/service-lane/problem) | [ServiceLane.java](/Problem%20Solving%20(Algorithms)/ServiceLane.java) | 20 | Easy
+|96| Strings | [Sherlock and Anagrams](https://www.hackerrank.com/challenges/sherlock-and-anagrams/problem) | [SherlockAndAnagrams.java](/Problem%20Solving%20(Algorithms)/SherlockAndAnagrams.java) | 50 | Medium
+|97| Search | [Sherlock and Array](https://www.hackerrank.com/challenges/sherlock-and-array/problem) | [SherlockAndArray.java](/Problem%20Solving%20(Algorithms)/SherlockAndArray.java) | 40 | Easy
+|98| Implementation | [Sherlock and Squares](https://www.hackerrank.com/challenges/sherlock-and-squares/problem) | [SherlockAndSquares.java](/Problem%20Solving%20(Algorithms)/SherlockAndSquares.java) | 20 | Easy
+|99| Greedy | [Sherlock and The Beast](https://www.hackerrank.com/challenges/sherlock-and-the-beast/problem) | [SherlockAndTheBeast.java](/Problem%20Solving%20(Algorithms)/SherlockAndTheBeast.java) | 30 | Easy
+|100| Warmup | [Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum/problem) | [SimpleArraySum.java](/Problem%20Solving%20(Algorithms)/SimpleArraySum.java) | 10 | Easy
+|101| Debugging | [Smart Number](https://www.hackerrank.com/challenges/smart-number/problem) | [SmartNumber.java](/Problem%20Solving%20(Algorithms)/SmartNumber.java) | 25 | Easy
+|102| Implementation | [Sales by Match](https://www.hackerrank.com/challenges/sock-merchant/problem) | [SockMerchant.java](/Problem%20Solving%20(Algorithms)/SockMerchant.java) | 10 | Easy
+|103| Warmup | [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem) | [SolveMeFirst.java](/Problem%20Solving%20(Algorithms)/SolveMeFirst.java) | 1 | Easy
+|104| Warmup | [Staircase](https://www.hackerrank.com/challenges/staircase/problem) | [Staircase.java](/Problem%20Solving%20(Algorithms)/Staircase.java) | 10 | Easy
+|105| Implementation | [Strange Counter](https://www.hackerrank.com/challenges/strange-code/problem) | [StrangeCounter.java](/Problem%20Solving%20(Algorithms)/StrangeCounter.java) | 30 | Easy
+|106| Strings | [String Construction](https://www.hackerrank.com/challenges/string-construction/problem) | [StringConstruction.java](/Problem%20Solving%20(Algorithms)/StringConstruction.java) | 25 | Easy
+|107| Strings | [Super Reduced String](https://www.hackerrank.com/challenges/reduced-string/problem) | [SuperReducedString.java](/Problem%20Solving%20(Algorithms)/SuperReducedString.java) | 10 | Easy
+|108| Implementation | [Taum and B'day](https://www.hackerrank.com/challenges/taum-and-bday/problem) | [TaumAndBday.java](/Problem%20Solving%20(Algorithms)/TaumAndBday.java) | 25 | Easy
+|109| Sorting | [The Full Counting Sort](https://www.hackerrank.com/challenges/countingsort4/problem) | [TheFullCountingSort.java](/Problem%20Solving%20(Algorithms)/TheFullCountingSort.java) | 40 | Medium
+|110| Implementation | [The Hurdle Race](https://www.hackerrank.com/challenges/the-hurdle-race/problem) | [TheHurdleRace.java](/Problem%20Solving%20(Algorithms)/TheHurdleRace.java) | 15 | Easy
+|111| Strings | [The Love-Letter Mystery](https://www.hackerrank.com/challenges/the-love-letter-mystery/problem) | [TheLoveLetterMystery.java](/Problem%20Solving%20(Algorithms)/TheLoveLetterMystery.java) | 20 | Easy
+|112| Implementation | [The Time in Words](https://www.hackerrank.com/challenges/the-time-in-words/problem) | [TheTimeInWords.java](/Problem%20Solving%20(Algorithms)/TheTimeInWords.java) | 25 | Medium
+|113| Warmup | [Time Conversion](https://www.hackerrank.com/challenges/time-conversion/problem) | [TimeConversion.java](/Problem%20Solving%20(Algorithms)/TimeConversion.java) | 15 | Easy
+|114| Strings | [Two Strings](https://www.hackerrank.com/challenges/two-strings/problem) | [TwoStrings.java](/Problem%20Solving%20(Algorithms)/TwoStrings.java) | 25 | Easy
+|115| Implementation | [Utopian Tree](https://www.hackerrank.com/challenges/utopian-tree/problem) | [UtopianTree.java](/Problem%20Solving%20(Algorithms)/UtopianTree.java) | 20 | Easy
+|116| Implementation | [Viral Advertising](https://www.hackerrank.com/challenges/strange-advertising/problem) | [ViralAdvertising.java](/Problem%20Solving%20(Algorithms)/ViralAdvertising.java) | 15 | Easy
+|117| Strings | [Weighted Uniform Strings](https://www.hackerrank.com/challenges/weighted-uniform-string/problem) | [WeightedUniformStrings.java](/Problem%20Solving%20(Algorithms)/WeightedUniformStrings.java) | 20 | Easy
+|118| Debugging | [XOR Strings](https://www.hackerrank.com/challenges/strings-xor/problem) | [XORStrings.java](/Problem%20Solving%20(Algorithms)/XORStrings.java) | 25 | Easy
+|119| Debugging | [Zig Zag Sequence](https://www.hackerrank.com/challenges/zig-zag-sequence/problem) | [ZigZagSequence.java](/Problem%20Solving%20(Algorithms)/ZigZagSequence.java) | 40 | Medium
